@@ -1,6 +1,6 @@
 # PICO Party Games
 
-PICO-8 game configurations for the [PICO Party](https://picoparty.io) multiplayer platform. Not affiliated with Lexaloffle.
+PICO-8 game configurations for the [PICO Party](https://picoparty.dwjiang.com) multiplayer platform. Not affiliated with Lexaloffle.
 
 ## Available Games
 
